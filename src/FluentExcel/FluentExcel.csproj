@@ -6,13 +6,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
 
     <PackageId>Swevo.FluentExcel</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Authors>Justin Bannister</Authors>
     <Copyright>Copyright (c) 2026 Justin Bannister</Copyright>
     <Description>A free, MIT-licensed fluent Excel generation library for .NET. Build workbooks, sheets, styled cells, and data tables with a declarative API on top of ClosedXML — no commercial subscription required, unlike EPPlus v5+.</Description>
     <PackageTags>excel;xlsx;spreadsheet;reporting;fluent;dotnet;csharp;closedxml;epplus-alternative</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
     <RepositoryUrl>https://github.com/Swevo/FluentExcel</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Swevo/FluentExcel</PackageProjectUrl>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
@@ -22,10 +23,11 @@
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
-    <PackageReleaseNotes>1.0.0: Initial release. Fluent Document/Sheet/Row/Cell builder with styling shortcuts (Bold/Italic/Color/Background/NumberFormat/Align/Border), a generic Table(...) helper for rendering IEnumerable&lt;T&gt; with headers, and freeze-pane/auto-filter/auto-fit helpers.</PackageReleaseNotes>
+    <PackageReleaseNotes>1.0.1: Add missing package icon. 1.0.0: Initial release. Fluent Document/Sheet/Row/Cell builder with styling shortcuts (Bold/Italic/Color/Background/NumberFormat/Align/Border), a generic Table(...) helper for rendering IEnumerable&lt;T&gt; with headers, and freeze-pane/auto-filter/auto-fit helpers.</PackageReleaseNotes>
   </PropertyGroup>
   <ItemGroup>
     <None Include="..\..\README.md" Pack="true" PackagePath="\" Condition="Exists('..\..\README.md')" />
+    <None Include="..\..\icon.png" Pack="true" PackagePath="\" Condition="Exists('..\..\icon.png')" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="ClosedXML" Version="0.105.*" />
