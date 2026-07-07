@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/FluentExcel/FluentExcel.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/FluentExcel.Tests/FluentExcel.Tests.csproj" />
+  </Folder>
+</Solution>
