@@ -94,6 +94,14 @@ row.Cell(status).Background(status == "Overdue" ? "#FFC7CE" : "#C6EFCE");
 
 Contributions and issues for any of the above are welcome.
 
+## Related Packages
+
+| Package | Downloads | Description |
+|---|---|---|
+| [Swevo.FluentPdf](https://www.nuget.org/packages/Swevo.FluentPdf) | [![Downloads](https://img.shields.io/nuget/dt/Swevo.FluentPdf.svg)](https://www.nuget.org/packages/Swevo.FluentPdf) | A free, MIT-licensed fluent PDF generation library for  |
+
+---
+
 ## 💼 Need .NET consulting?
 
 I'm the author of FluentExcel and a suite of compile-time source generators
